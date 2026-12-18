@@ -266,10 +266,16 @@ strong { color: var(--ink); font-weight: 700; }
 .g-note figcaption { display: grid; gap: 0.4rem; }
 .g-note-name { font-family: var(--display); font-weight: 700; font-size: var(--t-xl); line-height: 1.1; }
 .g-note-meta { font-size: var(--t-sm); color: var(--muted); }
-/* nine partners: balanced rows */
-.partner-grid li:last-child:nth-child(odd) { grid-column: span 2; }
+/* partner logos */
+.partner-grid li { padding: 1.5rem 1.25rem; }
+.partner-grid li img { display: block; width: auto; height: auto; max-width: 78%; max-height: 3.25rem; opacity: 0.9; transition: opacity 200ms var(--ease); }
+.partner-grid li:hover img { opacity: 1; }
+.partner-grid .p-soul-forest img { max-height: 5rem; }
+.partner-grid .p-c40 img { max-height: 3rem; }
+.partner-grid .p-rockwool img, .partner-grid .p-changenow img { max-width: 70%; }
 @media (min-width: 900px) {
-  .partner-grid li:last-child:nth-child(odd) { grid-column: auto; }
+  .partner-grid { grid-template-columns: repeat(4, 1fr); }
+  .partner-grid li { min-height: 9rem; }
 }
 
 /* NAT moments (overview) — slow marquee */
