@@ -2120,6 +2120,7 @@ body.lightbox-open .site-header { z-index: 1; }
 
 /* Davos 2027 upcoming event tiles: taller, stronger scrim for bright snowy photos */
 .tile-grid--events .tile { min-height: 480px; }
+.tile-grid--events2 .tile { min-height: 560px; }
 .tile-grid--events .tile-scrim { background: linear-gradient(to top, oklch(0.12 0.02 200 / 0.92) 0%, oklch(0.12 0.02 200 / 0.7) 50%, oklch(0.12 0.02 200 / 0.2) 100%); }
 
 /* Impact: six stat tiles sit as two even rows of three on desktop */
