@@ -266,13 +266,10 @@ strong { color: var(--ink); font-weight: 700; }
 .g-note figcaption { display: grid; gap: 0.4rem; }
 .g-note-name { font-family: var(--display); font-weight: 700; font-size: var(--t-xl); line-height: 1.1; }
 .g-note-meta { font-size: var(--t-sm); color: var(--muted); }
-/* five partners: balanced rows */
+/* nine partners: balanced rows */
 .partner-grid li:last-child:nth-child(odd) { grid-column: span 2; }
 @media (min-width: 900px) {
-  .partner-grid { grid-template-columns: repeat(6, 1fr); }
-  .partner-grid li { grid-column: span 2; }
-  .partner-grid li:nth-child(4):nth-last-child(2), .partner-grid li:nth-child(5):last-child { grid-column: span 3; }
-  .partner-grid li:last-child:nth-child(odd) { grid-column: span 3; }
+  .partner-grid li:last-child:nth-child(odd) { grid-column: auto; }
 }
 
 /* NAT moments (overview) — slow marquee */
